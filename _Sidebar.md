@@ -51,7 +51,7 @@
 <details>
     <summary> 회의록 </summary>
     <ul>
-        <li><a href="">월 일 - 기획 구체화</a></li>
+        <li><a href="https://thorn-tiara-c85.notion.site/1-cde1f497380e4aa5a6f6d061cff49791">11월 7일 - 기획 구체화</a></li>
         <li><a href="">월 일 - 기획 마무리</a></li>
     </ul>
 </details>
