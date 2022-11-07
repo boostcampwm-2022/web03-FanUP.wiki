@@ -1,1 +1,10 @@
 # FanUP Wiki
+
+## 팀 소개 👨‍👨‍👧‍👧
+
+### 슈크림 붕어빵 <img src="https://emoji.slack-edge.com/T03V2A4FCLA/%25EB%25B6%2595%25EC%2596%25B4%25EB%25B9%25B5/a505ebde7fbe37ec.png" width="22" height="22" />
+
+|J039_김성은|J058_김진성|J109_안병준|J218_홍성빈|
+|-|-|-|-|
+|![김성은](https://avatars.githubusercontent.com/u/88070657?v=4)|![김진성](https://avatars.githubusercontent.com/u/55318896?v=4)|![안병준](https://avatars.githubusercontent.com/u/78716842?v=4)|![홍성빈](https://avatars.githubusercontent.com/u/11497528?v=4)|
+|[@Seongeuniii](https://github.com/Seongeuniii)|[@CEOJINSUNG](https://github.com/CEOJINSUNG)|[@ BY-juun](https://github.com/BY-juun)|[@Sophoca](https://github.com/Sophoca)|
