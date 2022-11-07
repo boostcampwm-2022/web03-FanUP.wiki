@@ -6,5 +6,5 @@
 
 |J039_김성은|J058_김진성|J109_안병준|J218_홍성빈|
 |-|-|-|-|
-|![김성은](https://avatars.githubusercontent.com/u/88070657?v=4)|![김진성](https://avatars.githubusercontent.com/u/55318896?v=4)|![안병준](https://avatars.githubusercontent.com/u/78716842?v=4)|![홍성빈](https://avatars.githubusercontent.com/u/11497528?v=4)|
+|<img src="https://avatars.githubusercontent.com/u/88070657?v=4" width="200" height="200" />|<img src="https://avatars.githubusercontent.com/u/55318896?v=4" width="200" height="200" />|<img src="https://avatars.githubusercontent.com/u/78716842?v=4" width="200" height="200" />|<img src="https://avatars.githubusercontent.com/u/11497528?v=4" width="200" height="200" />|
 |[@Seongeuniii](https://github.com/Seongeuniii)|[@CEOJINSUNG](https://github.com/CEOJINSUNG)|[@ BY-juun](https://github.com/BY-juun)|[@Sophoca](https://github.com/Sophoca)|
