@@ -47,7 +47,12 @@
 </h3>
 <ul>
   <li><a href="">기획서</a></li>
-  <li><a href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba">테크스펙</a></li>
+  <li>
+    <a
+      href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba"
+      >테크스펙</a
+    >
+  </li>
   <li><a href="">백로그</a></li>
   <li><a href="">API</a></li>
   <li><a href="">ERD</a></li>
@@ -254,24 +259,26 @@
   >
   그라운드룰
 </h3>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#%EA%B3%B5%ED%86%B5"
-    >공통</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#github"
-    >GitHub</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98"
-    >코딩 컨벤션</a
-  >
-</p>
+<ul>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#%EA%B3%B5%ED%86%B5"
+      >공통</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#github"
+      >GitHub</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%93%9A-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%EB%A3%B0#%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98"
+      >코딩 컨벤션</a
+    >
+  </li>
+</ul>
 <hr />
 <h3>
   <a id="user-content--기술" class="anchor" aria-hidden="true" href="#-기술"
@@ -296,25 +303,27 @@
   >
   기술
 </h3>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D"
-    >기술 스택</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EC%84%A4%EA%B3%84--%EA%B5%AC%ED%98%84"
-    >설계 &amp; 구현</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0"
-    rel="nofollow"
-    >기술 공유</a
-  >
-</p>
+<ul>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D"
+      >기술 스택</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EC%84%A4%EA%B3%84--%EA%B5%AC%ED%98%84"
+      >설계 &amp; 구현</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0"
+      rel="nofollow"
+      >기술 공유</a
+    >
+  </li>
+</ul>
 <hr />
 <h3>
   <a id="user-content--발표" class="anchor" aria-hidden="true" href="#-발표">
@@ -340,44 +349,46 @@
   </g-emoji>
   발표
 </h3>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C"
-    rel="nofollow"
-    >기획 발표</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
-    rel="nofollow"
-    >2주차 데모 발표</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
-    rel="nofollow"
-    >3주차 데모 발표</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
-    rel="nofollow"
-    >4주차 데모 발표</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
-    rel="nofollow"
-    >5주차 데모 발표</a
-  >
-</p>
-<p>
-  <a
-    href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C"
-    >최종 발표</a
-  >
-</p>
+<ul>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C"
+      rel="nofollow"
+      >기획 발표</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
+      rel="nofollow"
+      >2주차 데모 발표</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#3%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
+      rel="nofollow"
+      >3주차 데모 발표</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
+      rel="nofollow"
+      >4주차 데모 발표</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#5%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8-%EB%B0%9C%ED%91%9C"
+      rel="nofollow"
+      >5주차 데모 발표</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#%EC%B5%9C%EC%A2%85-%EB%B0%9C%ED%91%9C"
+      >최종 발표</a
+    >
+  </li>
+</ul>
