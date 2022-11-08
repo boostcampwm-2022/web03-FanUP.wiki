@@ -47,7 +47,7 @@
 </h3>
 <ul>
   <li><a href="">기획서</a></li>
-  <li><a href="">테크스펙</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba">테크스펙</a></li>
   <li><a href="">백로그</a></li>
   <li><a href="">API</a></li>
   <li><a href="">ERD</a></li>
