@@ -95,6 +95,7 @@
 </h3>
 <ul>
   <li><a href="">기획서</a></li>
+  <li><a href="https://www.figma.com/file/uBxpeuF3ePHpdo1X6djLnm/FanUP?node-id=1%3A3">디자인</a></li>
   <li>
     <a
       href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba"
@@ -104,7 +105,6 @@
   <li><a href="">백로그</a></li>
   <li><a href="">API</a></li>
   <li><a href="">ERD</a></li>
-  <li><a href="">회의록</a></li>
 </ul>
 <hr />
 <h3>
