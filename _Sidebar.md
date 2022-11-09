@@ -109,10 +109,10 @@
 <hr />
 <h3>
   <a
-    id="user-content--미팅-기록"
+    id="user-content--데일리 스크럼"
     class="anchor"
     aria-hidden="true"
-    href="#-미팅-기록"
+    href="#-데일리 스크럼"
     ><svg
       class="octicon octicon-link"
       viewBox="0 0 16 16"
@@ -133,10 +133,8 @@
   >
     👨‍👩‍👧‍👦</g-emoji
   >
-  미팅 기록
+  데일리 스크럼
 </h3>
-<details open="">
-  <summary>데일리 스크럼</summary>
   <ul>
     <li>
       <a
@@ -175,7 +173,6 @@
       >
     </li>
   </ul>
-</details>
 <hr />
 <h3>
   <a
