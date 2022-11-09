@@ -102,7 +102,7 @@
       >테크스펙</a
     >
   </li>
-  <li><a href="">백로그</a></li>
+  <li><a href="https://docs.google.com/spreadsheets/d/1tVa492IRp92HJCfIx2UllWZlynxk1DIahQsAGiIjYRs/edit?usp=sharing">백로그</a></li>
   <li><a href="">API</a></li>
   <li><a href="">ERD</a></li>
 </ul>
