@@ -104,7 +104,7 @@
   </li>
   <li><a href="https://docs.google.com/spreadsheets/d/1tVa492IRp92HJCfIx2UllWZlynxk1DIahQsAGiIjYRs/edit?usp=sharing">백로그</a></li>
   <li><a href="">API</a></li>
-  <li><a href="">ERD</a></li>
+  <li><a href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/ERD">ERD</a></li>
 </ul>
 <hr />
 <h3>
