@@ -449,7 +449,7 @@
 <ul>
   <li>
     <a
-      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C#%EA%B8%B0%ED%9A%8D-%EB%B0%9C%ED%91%9C"
+      href="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/e10b05b8-e474-48d6-b279-78a8bb527d34/FanUP_%E1%84%80%E1%85%B5%E1%84%92%E1%85%AC%E1%86%A8_%E1%84%87%E1%85%A1%E1%86%AF%E1%84%91%E1%85%AD.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221111%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221111T053202Z&X-Amz-Expires=86400&X-Amz-Signature=acca2199e0f7e9c11b0ee364bf2ea5c56dad0963a020b7af55dcc39544f307c5&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22FanUP_%25E1%2584%2580%25E1%2585%25B5%25E1%2584%2592%25E1%2585%25AC%25E1%2586%25A8%2520%25E1%2584%2587%25E1%2585%25A1%25E1%2586%25AF%25E1%2584%2591%25E1%2585%25AD.pdf%22&x-id=GetObject"
       rel="nofollow"
       >기획 발표</a
     >
