@@ -94,8 +94,8 @@
   프로젝트
 </h3>
 <ul>
-  <li><a href="">기획서</a></li>
-  <li><a href="https://www.figma.com/file/uBxpeuF3ePHpdo1X6djLnm/FanUP?node-id=1%3A3">디자인</a></li>
+  <li><a href="https://www.figma.com/file/uBxpeuF3ePHpdo1X6djLnm/FanUP?node-id=0%3A1&t=zixXGRFckESj2aSI-1">기획서</a></li>
+  <li><a href="https://www.figma.com/file/uBxpeuF3ePHpdo1X6djLnm/FanUP?node-id=1%3A3&t=zixXGRFckESj2aSI-1">디자인</a></li>
   <li>
     <a
       href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba"
