@@ -98,7 +98,7 @@
   <li><a href="https://www.figma.com/file/uBxpeuF3ePHpdo1X6djLnm/FanUP?node-id=1%3A3&t=zixXGRFckESj2aSI-1">디자인</a></li>
   <li>
     <a
-      href="https://thorn-tiara-c85.notion.site/Tech-Spec-27d5f05c7d354f4985e6270a1b723dba"
+      href="https://thorn-tiara-c85.notion.site/Tech-Spec-8ba4bef080e048a19173d2f426505f8f"
       >테크스펙</a
     >
   </li>
@@ -237,8 +237,8 @@
   스프린트 계획
 </h3>
 <ul>
-  <li><a href="https://thorn-tiara-c85.notion.site/1-cde1f497380e4aa5a6f6d061cff49791" rel="nofollow">1주차 스프린트 계획</a></li>
-  <li><a href="" rel="nofollow">2주차 스프린트 계획</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/1-4b47e0fd28654120b0fd8237b13fd56f" rel="nofollow">1주차 스프린트 계획</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/2-7a9403f32d2a451b8355eeed21062ab1" rel="nofollow">2주차 스프린트 계획</a></li>
   <li><a href="" rel="nofollow">3주차 스프린트 계획</a></li>
   <li><a href="" rel="nofollow">4주차 스프린트 계획</a></li>
   <li><a href="" rel="nofollow">5주차 스프린트 계획</a></li>
@@ -449,7 +449,7 @@
 <ul>
   <li>
     <a
-      href="https://thorn-tiara-c85.notion.site/704f3f6342024fa79e8671dc29cf98cb"
+      href="https://thorn-tiara-c85.notion.site/db8697d2b8444d8e921627d570d42027"
       rel="nofollow"
       >기획 발표</a
     >
