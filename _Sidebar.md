@@ -203,7 +203,7 @@
 </h3>
 <ul>
   <li><a href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81" rel="nofollow">1주차 멘토링</a></li>
-  <li><a href="" rel="nofollow">2주차 멘토링</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/2-8164ddd41b3c4ffdbbe9ae5ec44a24b4" rel="nofollow">2주차 멘토링</a></li>
   <li><a href="" rel="nofollow">3주차 멘토링</a></li>
   <li><a href="" rel="nofollow">4주차 멘토링</a></li>
   <li><a href="" rel="nofollow">5주차 멘토링</a></li>
