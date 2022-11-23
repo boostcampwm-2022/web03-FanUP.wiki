@@ -456,7 +456,7 @@
   </li>
   <li>
     <a
-      href=""
+      href="https://thorn-tiara-c85.notion.site/2-ca449a2a3ba44c85add7454760172223"
       rel="nofollow"
       >2주차 데모 발표</a
     >
