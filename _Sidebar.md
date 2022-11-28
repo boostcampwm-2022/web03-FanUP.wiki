@@ -360,7 +360,7 @@
   </li>
   <li>
     <a
-      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D#4%EC%A3%BC%EC%B0%A8"
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/4%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0"
       >4주차</a
     >
   </li>
