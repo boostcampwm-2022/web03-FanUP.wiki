@@ -139,6 +139,27 @@
       >Nest.js에서 소켓 테스트하기</a
     >
   </li>
+  <li>
+    <a
+      href="https://byjuun.com/post/132"
+      rel="nofollow"
+      >Image Lazy Loading을 통한 최적화</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://byjuun.com/post/133"
+      rel="nofollow"
+      >Layout Shift 해결하기</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://byjuun.com/post/134"
+      rel="nofollow"
+      >Redux useSelector 렌더링 최적화</a
+    >
+  </li>
 </ul>
 <hr />
 <h3>
@@ -171,20 +192,6 @@
       href="https://thorn-tiara-c85.notion.site/MSA-Docker-0b1b1b66efde4002a7f1bd4c4f14d0c8"
       rel="nofollow"
       >MSA 에서 Docker로 배포할 때 겪었던 오류</a
-    >
-  </li>
-  <li>
-    <a
-      href="https://byjuun.com/post/132"
-      rel="nofollow"
-      >Image Lazy Loading을 통한 최적화</a
-    >
-  </li>
-  <li>
-    <a
-      href="https://byjuun.com/post/133"
-      rel="nofollow"
-      >Layout Shift 해결하기</a
     >
   </li>
 </ul>
