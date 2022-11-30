@@ -350,7 +350,7 @@
   <li><a href="https://thorn-tiara-c85.notion.site/1-4b47e0fd28654120b0fd8237b13fd56f" rel="nofollow">1주차 스프린트 계획</a></li>
   <li><a href="https://thorn-tiara-c85.notion.site/2-7a9403f32d2a451b8355eeed21062ab1" rel="nofollow">2주차 스프린트 계획</a></li>
   <li><a href="https://thorn-tiara-c85.notion.site/3-935d236123164b198923441be60df2ab" rel="nofollow">3주차 스프린트 계획</a></li>
-  <li><a href="" rel="nofollow">4주차 스프린트 계획</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/4-afd4a9cdc6f644e584fa7a0973200f01" rel="nofollow">4주차 스프린트 계획</a></li>
   <li><a href="" rel="nofollow">5주차 스프린트 계획</a></li>
 </ul>
 <hr />
