@@ -108,7 +108,7 @@
 </ul>
 <hr />
 <h3>
-  <a id="user-content--설계-고민과-결과" class="anchor" aria-hidden="true" href="#-설계-고민과-결과">
+  <a href="https://thorn-tiara-c85.notion.site/e1069837e28f4f0cbc6d75aa19d27b96?v=eb29d65c56bf4570a97706d976c1b07a" id="user-content--설계-고민과-결과" class="anchor" aria-hidden="true" href="#-설계-고민과-결과">
     <svg
       class="octicon octicon-link"
       viewBox="0 0 16 16"
@@ -158,6 +158,20 @@
       href="https://byjuun.com/post/134"
       rel="nofollow"
       >Redux useSelector 렌더링 최적화</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://thorn-tiara-c85.notion.site/MSA-Gateway-Microservice-94b7bdffb2464bd9b7b5798a6575c1d0"
+      rel="nofollow"
+      >MSA 에서 Gateway와 Microservice로 이어지는 파일 통신은 어떻게 할까?</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://thorn-tiara-c85.notion.site/MSA-service-a1155e7c3a44498aab183beb1d05bcc1"
+      rel="nofollow"
+      >MSA에서 service 간 통신 방식</a
     >
   </li>
 </ul>
