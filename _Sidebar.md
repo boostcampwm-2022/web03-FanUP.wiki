@@ -155,6 +155,13 @@
   </li>
   <li>
     <a
+      href="https://byjuun.com/post/135"
+      rel="nofollow"
+      >Nginx에서 HTTP Cache 설정을 통한 최적화</a
+    >
+  </li>
+  <li>
+    <a
       href="https://byjuun.com/post/134"
       rel="nofollow"
       >Redux useSelector 렌더링 최적화</a
