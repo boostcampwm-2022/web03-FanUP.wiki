@@ -108,7 +108,7 @@
 </ul>
 <hr />
 <h3>
-  <a href="https://thorn-tiara-c85.notion.site/e1069837e28f4f0cbc6d75aa19d27b96?v=eb29d65c56bf4570a97706d976c1b07a" id="user-content--설계-고민과-결과" class="anchor" aria-hidden="true" href="#-설계-고민과-결과">
+  <a href="" id="user-content--설계-고민과-결과" class="anchor" aria-hidden="true" href="#-설계-고민과-결과">
     <svg
       class="octicon octicon-link"
       viewBox="0 0 16 16"
@@ -129,7 +129,7 @@
     fallback-src="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C"
     >📖
   </g-emoji>
-  설계 고민과 결과
+  <a href="https://thorn-tiara-c85.notion.site/e1069837e28f4f0cbc6d75aa19d27b96?v=eb29d65c56bf4570a97706d976c1b07a">설계 고민과 결과</a>
 </h3>
 <ul>
   <li>
