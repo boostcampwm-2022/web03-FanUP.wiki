@@ -174,6 +174,13 @@
       >MSA에서 service 간 통신 방식</a
     >
   </li>
+  <li>
+    <a
+      href="https://thorn-tiara-c85.notion.site/Nest-js-b7e4105b42084d67b33df346476a2ae6"
+      rel="nofollow"
+      >Nest.js 에서 자동으로 팬미팅 방 생성하는 스케줄링은 어떻게 해야할까?</a
+    >
+  </li>
 </ul>
 <hr />
 <h3>
