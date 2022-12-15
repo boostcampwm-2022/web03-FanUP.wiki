@@ -337,7 +337,8 @@
   <li><a href="https://thorn-tiara-c85.notion.site/2-7a9403f32d2a451b8355eeed21062ab1" rel="nofollow">2주차 스프린트 계획</a></li>
   <li><a href="https://thorn-tiara-c85.notion.site/3-935d236123164b198923441be60df2ab" rel="nofollow">3주차 스프린트 계획</a></li>
   <li><a href="https://thorn-tiara-c85.notion.site/4-afd4a9cdc6f644e584fa7a0973200f01" rel="nofollow">4주차 스프린트 계획</a></li>
-  <li><a href="" rel="nofollow">5주차 스프린트 계획</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/5-fa521ac6de834467b36023c082ef84d6" rel="nofollow">5주차 스프린트 계획</a></li>
+  <li><a href="https://thorn-tiara-c85.notion.site/6-3d0e3eaef89f45338c00807687c2c1b8" rel="nofollow">6주차 스프린트 계획</a></li>
 </ul>
 <hr />
 <h3>
@@ -467,7 +468,7 @@
   </li>
   <li>
     <a
-      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%ED%9A%8C%EA%B3%A0%EB%A1%9D#6%EC%A3%BC%EC%B0%A8"
+      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/6%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EA%B0%9C%EC%9D%B8%ED%9A%8C%EA%B3%A0"
       >6주차</a
     >
   </li>
