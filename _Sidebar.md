@@ -559,29 +559,35 @@
   </li>
   <li>
     <a
-      href=""
+      href="https://thorn-tiara-c85.notion.site/3-6b1f05246aca4a0baf0535359c874916"
       rel="nofollow"
       >3주차 데모 발표</a
     >
   </li>
   <li>
     <a
-      href=""
+      href="https://thorn-tiara-c85.notion.site/4-4dccfe8fe15a4368a679551df66576f7"
       rel="nofollow"
       >4주차 데모 발표</a
     >
   </li>
   <li>
     <a
-      href=""
+      href="https://thorn-tiara-c85.notion.site/5-1b3a0c4748fe4a1a8701d6c69d26ff0a"
       rel="nofollow"
       >5주차 데모 발표</a
     >
   </li>
   <li>
     <a
-      href=""
-      >최종 발표</a
+      href="https://www.youtube.com/watch?v=1fcd9U0Zqjw"
+      >최종 시연 영상</a
+    >
+  </li>
+  <li>
+    <a
+      href="https://www.youtube.com/watch?v=h4gNHL5bNVE"
+      >최종 발표 영상(기술적 도전과 해결과정)</a
     >
   </li>
 </ul>
