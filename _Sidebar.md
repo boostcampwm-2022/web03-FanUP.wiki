@@ -503,19 +503,6 @@
       >기술 스택</a
     >
   </li>
-  <li>
-    <a
-      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EC%84%A4%EA%B3%84--%EA%B5%AC%ED%98%84"
-      >설계 &amp; 구현</a
-    >
-  </li>
-  <li>
-    <a
-      href="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%92%A1-%EA%B8%B0%EC%88%A0#%EA%B8%B0%EC%88%A0-%EA%B3%B5%EC%9C%A0"
-      rel="nofollow"
-      >기술 공유</a
-    >
-  </li>
 </ul>
 <hr />
 <h3>
