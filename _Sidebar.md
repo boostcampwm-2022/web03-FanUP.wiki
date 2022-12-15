@@ -205,7 +205,7 @@
     fallback-src="https://github.com/boostcampwm-2022/web03-FanUP/wiki/%F0%9F%97%A3-%EB%B0%9C%ED%91%9C"
     >🌕
   </g-emoji>
-  트러블 슈팅
+  <a href="https://thorn-tiara-c85.notion.site/5d3961e68a994a579d7d24d5be08e50f?v=ac72aec7c9a44f6bb56945c2714ef95e">트러블 슈팅</a>
 </h3>
 <ul>
   <li>
