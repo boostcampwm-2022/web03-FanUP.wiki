@@ -574,7 +574,7 @@
   </li>
   <li>
     <a
-      href="https://www.youtube.com/watch?v=h4gNHL5bNVE"
+      href="https://www.youtube.com/watch?v=tUF6MR6bJxQ"
       >최종 발표 영상(기술적 도전과 해결과정)</a
     >
   </li>
