@@ -236,6 +236,13 @@
       >Layout Shift 해결하기</a
     >
   </li>
+  <li>
+    <a
+      href="https://thorn-tiara-c85.notion.site/debounce-with-Optimistic-UI-92239e5b682c47f596fbcfc2e5e966f5"
+      rel="nofollow"
+      >무한요청을 막기위한 Debounce와 UX를 위한 Optimistic UI</a
+    >
+  </li>
 </ul>
 <hr />
 <h3>
